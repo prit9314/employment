@@ -1,0 +1,196 @@
+{
+  "Empolyee": [
+    {
+      "id": "8a81",
+      "name": "Naresh Khimsuriya",
+      "salary": "80000",
+      "role": "Gim",
+      "email": "naresh@gmail.com",
+      "phone": "7412589630"
+    },
+    {
+      "id": "b03f",
+      "name": "Yuvraj Patel",
+      "role": "Trainer",
+      "email": "yuvrajp@gmail.com",
+      "phone": "9373689805",
+      "salary": "44000"
+    },
+    {
+      "id": "9721",
+      "name": "Tirth Bhalala",
+      "role": "Developer",
+      "email": "tirthbhalala51@gmail.com",
+      "phone": "8980560795",
+      "salary": "12000"
+    },
+    {
+      "id": "f2a8",
+      "name": "Tirth Bhalala",
+      "role": "Developer",
+      "email": "tirthbhalala510@gmail.com",
+      "phone": "8980222543",
+      "salary": "777777"
+    },
+    {
+      "id": "g101",
+      "name": "Ravi Patel",
+      "role": "Manager",
+      "email": "ravi.patel@gmail.com",
+      "phone": "9824012345",
+      "salary": "65000"
+    },
+    {
+      "id": "g102",
+      "name": "Amit Shah",
+      "role": "Accountant",
+      "email": "amit.shah@gmail.com",
+      "phone": "9825098765",
+      "salary": "42000"
+    },
+    {
+      "id": "g103",
+      "name": "Mehul Joshi",
+      "role": "Software Engineer",
+      "email": "mehul.joshi@gmail.com",
+      "phone": "9824011122",
+      "salary": "55000"
+    },
+    {
+      "id": "g104",
+      "name": "Parth Trivedi",
+      "role": "Teacher",
+      "email": "parth.trivedi@gmail.com",
+      "phone": "9723009988",
+      "salary": "30000"
+    },
+    {
+      "id": "g105",
+      "name": "Bhavesh Parmar",
+      "role": "Electrician",
+      "email": "bhavesh.parmar@gmail.com",
+      "phone": "9106004455",
+      "salary": "25000"
+    },
+    {
+      "id": "g106",
+      "name": "Rajesh Desai",
+      "role": "Doctor",
+      "email": "rajesh.desai@gmail.com",
+      "phone": "9979001122",
+      "salary": "95000"
+    },
+    {
+      "id": "g107",
+      "name": "Jignesh Patel",
+      "role": "Lawyer",
+      "email": "jignesh.patel@gmail.com",
+      "phone": "9725998877",
+      "salary": "70000"
+    },
+    {
+      "id": "g108",
+      "name": "Darshan Shah",
+      "role": "Engineer",
+      "email": "darshan.shah@gmail.com",
+      "phone": "9825055500",
+      "salary": "60000"
+    },
+    {
+      "id": "g109",
+      "name": "Ankit Patel",
+      "role": "Civil Engineer",
+      "email": "ankit.patel@gmail.com",
+      "phone": "9638007744",
+      "salary": "58000"
+    },
+    {
+      "id": "g110",
+      "name": "Rakesh Mehta",
+      "role": "Businessman",
+      "email": "rakesh.mehta@gmail.com",
+      "phone": "9824012233",
+      "salary": "120000"
+    },
+    {
+      "id": "g111",
+      "name": "Sandeep Rana",
+      "role": "Driver",
+      "email": "sandeep.rana@gmail.com",
+      "phone": "9714996633",
+      "salary": "20000"
+    },
+    {
+      "id": "g112",
+      "name": "Vikas Solanki",
+      "role": "Police Officer",
+      "email": "vikas.solanki@gmail.com",
+      "phone": "9725441122",
+      "salary": "40000"
+    },
+    {
+      "id": "g113",
+      "name": "Manish Bhatt",
+      "role": "Banker",
+      "email": "manish.bhatt@gmail.com",
+      "phone": "9825034567",
+      "salary": "55000"
+    },
+    {
+      "id": "g114",
+      "name": "Nilesh Chauhan",
+      "role": "Farmer",
+      "email": "nilesh.chauhan@gmail.com",
+      "phone": "9879011223",
+      "salary": "18000"
+    },
+    {
+      "id": "g115",
+      "name": "Harshil Pandya",
+      "role": "Architect",
+      "email": "harshil.pandya@gmail.com",
+      "phone": "9724008899",
+      "salary": "75000"
+    },
+    {
+      "id": "g116",
+      "name": "Krishna Dave",
+      "role": "Teacher",
+      "email": "krishna.dave@gmail.com",
+      "phone": "9879223344",
+      "salary": "35000"
+    },
+    {
+      "id": "g117",
+      "name": "Rohit Patel",
+      "role": "CA",
+      "email": "rohit.ca@gmail.com",
+      "phone": "9819012345",
+      "salary": "80000"
+    },
+    {
+      "id": "g118",
+      "name": "Devang Shah",
+      "role": "HR Manager",
+      "email": "devang.shah@gmail.com",
+      "phone": "9825099112",
+      "salary": "68000"
+    },
+    {
+      "id": "g119",
+      "name": "Kunal Shukla",
+      "role": "Marketing",
+      "email": "kunal.shukla@gmail.com",
+      "phone": "9725007788",
+      "salary": "50000"
+    },
+    {
+      "id": "g120",
+      "name": "Vivek Joshi",
+      "role": "Designer",
+      "email": "vivek.joshi@gmail.com",
+      "phone": "9824066677",
+      "salary": "47000"
+    }
+  ]
+}
